@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nature Explorer — Parks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header class="site-header">
+    <nav class="site-nav">
+      <img src="dedpool1.jpg" alt="Nature Explorer logo" />
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="parks.html" aria-current="page">Parks</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Parks Directory</h1>
+    <p>Browse parks by region and amenities.</p>
+
+    <!-- Grid: ensure images are 100% only inside .grid -->
+    <section aria-labelledby="parks-grid-title">
+      <h2 id="parks-grid-title">Top Parks</h2>
+      <div class="grid">
+        <article>
+          <img src="dedpool2.jpg" alt="Wide meadow with flowers" />
+          <h3>Meadow Reserve</h3>
+          <p>Accessible trails and seasonal flower blooms.</p>
+        </article>
+        <article>
+          <img src="dedpool3.jpg" alt="Rocky cliffs with ocean view" />
+          <h3>Cliffside Park</h3>
+          <p>Coastal views and bird-watching spots.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Flex: images here must NOT be stretched by .grid img rule -->
+    <section aria-labelledby="amenities-title">
+      <h2 id="amenities-title">Amenities</h2>
+      <div class="flex">
+        <div class="card">
+          <img src="dedpool4.jpg" alt="Playground area for kids" />
+          <h3>Playground</h3>
+          <p>Modern equipment and shaded seating.</p>
+        </div>
+        <div class="card">
+          <img src="dedpool5.jpg" alt="Picnic tables under trees" />
+          <h3>Picnic Areas</h3>
+          <p>Grills, tables, and waste bins throughout.</p>
+        </div>
+        <div class="card">
+          <img src="dedpool6.jpg" alt="Dog-friendly trail signage" />
+          <h3>Dog-Friendly Trails</h3>
+          <p>Clearly marked routes and water stations.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Nature Explorer</p>
+  </footer>
+</body>
+</html>
